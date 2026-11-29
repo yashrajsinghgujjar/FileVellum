@@ -1,0 +1,21 @@
+{
+  "name": "File Vellum",
+  "short_name": "File Vellum",
+  "description": "Free Online PDF, Image & File Tools",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#f4f038",
+  "icons": [
+    {
+      "src": "/static/images/29.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/images/29.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
