@@ -204,6 +204,10 @@ def contact_message():
         app.logger.exception('Could not send FileVellum contact email.')
         return jsonify({'success': False, 'error': 'Message could not be sent right now. Please try again later.'}), 502
 
+@app.route("/health")
+def health():
+    return "ok", 200
+
 @app.route('/about-founders')
 def about_founders():
     return send_file(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'about_founders.html'))
